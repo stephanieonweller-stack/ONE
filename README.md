@@ -11,13 +11,13 @@ Publications by Stephanie L. Onweller.
 - **Zenodo:** https://zenodo.org/records/25580159
 - **Folder:** [`millennium/`](millennium/)
 
-### Lean 4 formalization of the shared spine: [`millennium/lean/`](millennium/lean/)
+### Lean 4 formalization: [`millennium/lean/`](millennium/lean/)
 
 - **Toolchain:** Lean 4.26.0 with Mathlib v4.26.0.
-- **Contents:** 10 modules in [`millennium/lean/OneMillennium/`](millennium/lean/OneMillennium/) plus the two original starter files in [`millennium/lean/existing_starter/`](millennium/lean/existing_starter/).
-- **Audit:** 273 theorems audited; 0 `sorry`, 0 `native_decide`, and no custom axioms. Every audited theorem uses only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`), or none.
-- **Highlights:** Triune Codon equilibrium geometry; the coupling `γ*` and its decimal enclosure; the catenoid charge; `U(16)` characters, Walsh–Hadamard unitarity and Parseval; Mellin nonvanishing `|H(s)| > 0` on the critical strip; strict monotonicity of `λ_min` as the throat shrinks; and a kernel-verified uniform prime-spine Gram floor `G_N ⪰ 6.792337 I` for all `N`, plugged directly into the Minimal-Throat results with no assumed `G ⪰ cI`.
-- **Scope:** This is a formalization of the shared spine, not of the Millennium claims themselves. Global hypotheses used by the Millennium chapters, such as the prime margin `μ(p) ≥ μ*` for all primes, remain explicit assumptions. See [`millennium/lean/REPORT.md`](millennium/lean/REPORT.md) and [`millennium/lean/axiom_audit.txt`](millennium/lean/axiom_audit.txt).
+- **Contents:** **16 modules** in [`millennium/lean/OneMillennium/`](millennium/lean/OneMillennium/): the 10 shared-spine modules plus all 6 Millennium chapters (Riemann Hypothesis, BSD, Hodge, Yang–Mills, Navier–Stokes, P vs NP), and the two original starter files in [`millennium/lean/existing_starter/`](millennium/lean/existing_starter/).
+- **Audit:** **756 audited theorem entries**; **0 `sorry`**, **0 `native_decide`**, and no custom axioms. Every audited theorem uses only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`), or none.
+- **Highlights:** Triune Codon equilibrium geometry; the coupling `γ*` and its decimal enclosure; the catenoid charge; `U(16)` characters, Walsh–Hadamard unitarity and Parseval; Mellin nonvanishing `|H(s)| > 0` on the critical strip; strict monotonicity of `λ_min` as the throat shrinks; and a kernel-verified uniform prime-spine Gram floor `G_N ⪰ 6.792337 I` for all `N`, used directly by the Minimal-Throat results and by each chapter module.
+- **Scope:** The algebraic, analytic and finite results in each chapter are proved in Lean. Each chapter's unproved global, continuum or complexity step is isolated as an explicit named hypothesis parameter in that chapter's conditional bridge theorem (for example `hRayPos` and `hLandauBridge` for RH, `hContinuumScalingLimit` and `hOSReconstruction` for Yang–Mills, `hGlobalLargeData3DRegularity` for Navier–Stokes, and `hUniformLowerBoundTransfer` for P vs NP). These bridges are conditional, so the Millennium claims themselves are not proved unconditionally. See [`millennium/lean/REPORT.md`](millennium/lean/REPORT.md) and [`millennium/lean/axiom_audit.txt`](millennium/lean/axiom_audit.txt).
 - **Build:** `cd millennium/lean && lake exe cache get && lake build`
 
 ### [ONE:  The Cartographer's Lantern ~ One God, In Everything, Infinitely](cartographers-lantern/)
